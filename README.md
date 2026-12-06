@@ -62,7 +62,6 @@ The separate Random Forest models achieved the best validation performance among
 - NumPy
 - Matplotlib
 - Sklearn
-- seaborn
 - Seaborn
 - Scikit-learn
 - Jupyter Notebook
